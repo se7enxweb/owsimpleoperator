@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/owsimpleoperator",
     "description": "Exponential extension which provides function based custom template operator support to generate complex template logic increadibly simply. Provides for simple template operator implementation guide that is needed quite often, yet missing in Exponential. Great for smart developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "template", "operator", "extension", "template operator" ],
     "homepage": "https://github.com/se7enxweb/owsimpleoperator",
     "license": "GPL-3.0-or-later",
@@ -28,9 +28,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "owsimpleoperator",
         "ezpublish-legacy-extension-name": "owsimpleoperator"
     }
 }

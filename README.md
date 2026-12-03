@@ -93,3 +93,5 @@ Please read doc/INSTALL.md for more detailed information and example solutions.
    Some problems are more common than others.
 
    The most common ones are listed in the the doc/INSTALL.md
+
+**Official status:** Officially Supported for Exponential 6.

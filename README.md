@@ -43,6 +43,8 @@ If you want to use a PHP Function as a template operator it must be enabled with
 If you want to use a PHP Class Method as a template operator it must be enabled within owsimpleoperator.ini.append.php:[ClassOperators] PermittedClassOperatorList[]
 
 # Copyright
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
    ------------
 
 OW Simple Operator is copyright 2011 - 2014 OPEN WIDE and 1999 - 2014 Brookins Consulting
